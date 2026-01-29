@@ -189,8 +189,36 @@ const Home: NextPage = () => {
 
       {/* Main Content */}
       <main className="max-w-4xl mx-auto px-6 py-12">
+        {/* Feature Request Banner */}
+        <div className="bg-yellow-500/20 border border-yellow-500/50 rounded-2xl p-4 mb-8 text-center">
+          <p className="text-yellow-200">
+            <span className="font-bold">⚠️ Feature Request:</span> This crowdfund concept requires{" "}
+            <a
+              href="https://x.com/bankrbot"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-yellow-400 underline hover:text-yellow-300"
+            >
+              @bankrbot
+            </a>{" "}
+            to build and support group pooling functionality.{" "}
+            <a
+              href="https://x.com/0xDeployer"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-yellow-400 underline hover:text-yellow-300"
+            >
+              @0xDeployer
+            </a>{" "}
+            — can we make this happen? 🙏
+          </p>
+        </div>
+
         {/* Hero Section */}
         <div className="text-center mb-12">
+          <div className="inline-block bg-purple-500/30 text-purple-200 text-sm font-bold px-3 py-1 rounded-full mb-4">
+            🚧 CONCEPT / COMING SOON
+          </div>
           <h1 className="text-5xl font-bold text-white mb-4">
             Acquire <span className="text-yellow-400">bankrclub.eth</span>
           </h1>

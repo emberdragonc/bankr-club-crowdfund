@@ -22,8 +22,8 @@ contract BankrClubCrowdfund is ReentrancyGuard {
     /// @notice Burn address for $CLAWDIA
     address public constant BURN_ADDRESS = 0x000000000000000000000000000000000000dEaD;
     
-    /// @notice Target amount to raise (0.69 ETH for bankrclub.eth)
-    uint256 public constant TARGET_AMOUNT = 0.69 ether;
+    /// @notice Target amount to raise (0.35 ETH for bankrclub.eth - discounted!)
+    uint256 public constant TARGET_AMOUNT = 0.35 ether;
     
     // ============ State ============
     
